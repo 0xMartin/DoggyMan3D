@@ -91,7 +91,7 @@ copyright holders are licensed under the [MIT License](./LICENSE). This does
 not cover game assets such as models, animations,
 audio or third-party code and packages from Unity Asset Store.
 
-The project includes both team-created and third-party assets, including assets
+The project includes both team-created and free third-party assets, including assets
 from the Unity Asset Store and sound effects from Freesound. Their respective
 licenses and permissions must be checked before using or redistributing them;
 their presence in this repository does not grant rights to them.
