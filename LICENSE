@@ -1,11 +1,12 @@
-MIT License
+MIT License (with scope limitation and attribution requirement)
 
 Copyright (c) 2024 Martin Krčma, Eliška Obadalová, Pavel Ševšík
 
+Scope:
 This license applies only to the original game source code and Unity project
 configuration authored by the copyright holders. It does not apply to game
-assets, including models, animations, textures, audio or to third-party code
-and packages. Those materials remain subject to their respective rights and 
+assets, including models, animations, textures, audio, or to third-party code
+and packages. Those materials remain subject to their respective rights and
 licenses.
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
@@ -15,8 +16,13 @@ to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
 copies of the Software, and to permit persons to whom the Software is
 furnished to do so, subject to the following conditions:
 
-The above copyright notice and this permission notice shall be included in all
+1. The above copyright notice and this permission notice shall be included in all
 copies or substantial portions of the Software.
+
+2. The original authors ("Martin Krčma, Eliška Obadalová, Pavel Ševšík") must
+be credited in any derivative works and clearly visible in any redistributed
+versions of the Software (for example in accompanying documentation, license
+notices, or credits).
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
 IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
